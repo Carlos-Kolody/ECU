@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+ECU-RTOS-entrega.zip
+instrucoes_extraidas.txt
+scripts/upload_to_github.py

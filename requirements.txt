@@ -1,0 +1,3 @@
+# O projeto usa apenas bibliotecas padrao do Python.
+# Execute com Python 3.10+.
+
